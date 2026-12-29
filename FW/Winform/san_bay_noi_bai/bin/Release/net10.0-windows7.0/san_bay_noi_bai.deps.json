@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "san_bay_noi_bai/1.0.0": {
+        "runtime": {
+          "san_bay_noi_bai.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "san_bay_noi_bai/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

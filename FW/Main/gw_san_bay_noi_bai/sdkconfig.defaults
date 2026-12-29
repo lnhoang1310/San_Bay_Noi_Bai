@@ -1,0 +1,96 @@
+# =====================================================================
+# Gateway_V2 - Noi Bai: ESP32-S3-WROOM-1 N16R8 (16 MB flash QIO, 8 MB PSRAM octal)
+# Chi co hieu luc khi CHUA co file sdkconfig -> sua file nay xong phai xoa sdkconfig roi build lai
+# =====================================================================
+CONFIG_IDF_TARGET="esp32s3"
+
+# ---------- CPU / flash ----------
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+
+# Ban chay that: toi uu toc do (-O2). Can debug tung buoc thi doi lai CONFIG_COMPILER_OPTIMIZATION_DEBUG=y
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+
+# ---------- PSRAM 8 MB octal ----------
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+# Chay code + hang so tu PSRAM: khi ghi flash (nap FW qua AP, NVS, coredump) CPU khong bi dung
+# -> UART 4G / RS485 khong mat byte, PPP khong rot
+CONFIG_SPIRAM_XIP_FROM_PSRAM=y
+# Buffer WiFi / lwIP duoc dat o PSRAM -> de danh RAM noi cho task + DMA
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+# TLS (cloud MQTT sau nay) cap phat o PSRAM, tiet kiem ~40 KB RAM noi moi ket noi
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+
+# ---------- Bang phan vung + OTA ----------
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+# Firmware moi khong chay toi luc xac nhan (60 s, xem main) -> bootloader tu quay ve ban cu
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+
+# ---------- Chan doan ----------
+CONFIG_ESP_COREDUMP_ENABLE_TO_FLASH=y
+CONFIG_ESP_COREDUMP_DATA_FORMAT_ELF=y
+CONFIG_ESP_COREDUMP_CHECKSUM_CRC32=y
+CONFIG_ESP_SYSTEM_PANIC_PRINT_REBOOT=y
+
+# ---------- Watchdog: mach dat o tram, khong co nguoi -> treo thi tu khoi dong lai ----------
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=10
+CONFIG_ESP_TASK_WDT_PANIC=y
+CONFIG_ESP_BROWNOUT_DET=y
+
+# ---------- Console ----------
+# UART0 (cong nap). IO19/IO20 dung cho RS485 thu 2 -> tat USB-Serial-JTAG
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_USJ_ENABLE_USB_SERIAL_JTAG=n
+
+# ---------- Stack cac task he thong ----------
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=6144
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=4096
+CONFIG_ESP_TIMER_TASK_STACK_SIZE=4096
+CONFIG_LWIP_TCPIP_TASK_STACK_SIZE=4096
+CONFIG_FREERTOS_HZ=1000
+CONFIG_FREERTOS_CHECK_STACKOVERFLOW_CANARY=y
+# Cho phep doc muc stack con trong cua tung task (uxTaskGetSystemState) de chan doan
+CONFIG_FREERTOS_USE_TRACE_FACILITY=y
+
+# ---------- UART (4G + RS485) ----------
+# Ngat UART nam trong IRAM: van nhan du lieu ca khi cache tat
+CONFIG_UART_ISR_IN_IRAM=y
+
+# ---------- Log ----------
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+# Tat ma mau ANSI (file log tren the sach hon)
+CONFIG_LOG_COLORS=n
+
+# ---------- 4G PPP ----------
+CONFIG_LWIP_PPP_SUPPORT=y
+CONFIG_LWIP_PPP_PAP_SUPPORT=y
+CONFIG_LWIP_PPP_CHAP_SUPPORT=y
+CONFIG_LWIP_PPP_NOTIFY_PHASE_SUPPORT=y
+
+# ---------- NTP ----------
+# ntp_time.c dung 3 may chu (mac dinh IDF chi 1)
+CONFIG_LWIP_SNTP_MAX_SERVERS=3
+# Dong bo lai moi 1 gio (RTC PCF8563 giu gio giua cac lan)
+CONFIG_LWIP_SNTP_UPDATE_DELAY=3600000
+
+# ---------- WiFi: chi AP nap firmware ----------
+# Cau hinh AP nam trong code, khong luu NVS
+CONFIG_ESP_WIFI_NVS_ENABLED=n
+
+# ---------- HTTP server (trang nap firmware) ----------
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=256
+
+# ---------- The SD ----------
+# Ten file 8.3 (LOG/20261218.LOG, QUEUE/Q0000001.BIN) -> khong can ten dai
+CONFIG_FATFS_LFN_NONE=y
+
+# ---------- OTA tu server: cho phep tai qua http:// khi test (OTA_ALLOW_HTTP trong app_config.h) ----------
+CONFIG_ESP_HTTPS_OTA_ALLOW_HTTP=y

@@ -1,0 +1,729 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.1\tools/idf_monitor.py -p COM19 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\gw_san_bay_noi_bai.elf D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.1\tools\idf.py' '-p' 'COM19'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1700
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x3218
+entry 0x403c894c
+[0;32mI (25) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec 19 2026 01:28:27[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (26) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (32) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (40) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (44) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (68) boot:  1 otadata          OTA data         01 00 0000f000 00002000[0m
+[0;32mI (74) boot:  2 phy_init         RF data          01 01 00011000 00001000[0m
+[0;32mI (81) boot:  3 ota_0            OTA app          00 10 00020000 00400000[0m
+[0;32mI (87) boot:  4 ota_1            OTA app          00 11 00420000 00400000[0m
+[0;32mI (94) boot:  5 coredump         Unknown data     01 03 00820000 00020000[0m
+[0;32mI (100) boot: End of partition table[0m
+[0;32mI (104) esp_image: segment 0: paddr=00020020 vaddr=3c0d0020 size=2d820h (186400) map[0m
+[0;32mI (139) esp_image: segment 1: paddr=0004d848 vaddr=3fc9f800 size=027d0h ( 10192) load[0m
+[0;32mI (141) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=c5664h (808548) map[0m
+[0;32mI (263) esp_image: segment 3: paddr=0011568c vaddr=3fca1fd0 size=030a0h ( 12448) load[0m
+[0;32mI (265) esp_image: segment 4: paddr=00118734 vaddr=40374000 size=1b7bch (112572) load[0m
+[0;32mI (288) esp_image: segment 5: paddr=00133ef8 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (299) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (299) boot: Disabling RNG early entropy source...[0m
+[0;32mI (309) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (309) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (309) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (311) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (316) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (320) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (324) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (329) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (334) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (338) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (344) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (348) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (352) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (356) esp_psram: Speed: 80MHz[0m
+[0;32mI (373) mmu_psram: Read only data copied and mapped to SPIRAM[0m
+[0;32mI (439) mmu_psram: Instructions copied and mapped to SPIRAM[0m
+[0;32mI (439) cpu_start: Multicore app[0m
+[0;32mI (801) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (809) cpu_start: Pro cpu start user code[0m
+[0;32mI (809) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (809) app_init: Application information:[0m
+[0;32mI (809) app_init: Project name:     gw_san_bay_noi_bai[0m
+[0;32mI (814) app_init: App version:      1[0m
+[0;32mI (817) app_init: Compile time:     Dec 19 2026 01:27:38[0m
+[0;32mI (822) app_init: ELF file SHA256:  aa868935a...[0m
+[0;32mI (827) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (831) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (835) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (839) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (843) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (849) heap_init: At 3FCAB4D8 len 0003E238 (248 KiB): RAM[0m
+[0;32mI (854) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (859) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (865) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (870) esp_psram: Adding pool of 7168K of PSRAM memory to heap allocator[0m
+[0;32mI (876) esp_psram: Adding pool of 9K of PSRAM memory gap generated due to end address alignment of drom to the heap allocator[0m
+[0;32mI (888) spi_flash: detected chip: generic[0m
+[0;32mI (891) spi_flash: flash io: qio[0m
+[0;32mI (894) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (900) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (907) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (912) esp_core_dump_flash: Found partition 'coredump' @ 820000 131072 bytes[0m
+[0;32mI (919) main_task: Started on CPU0[0m
+[0;32mI (922) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (930) main_task: Calling app_main()[0m
+[0;32mI (937) device_id: device_id = ACA7041DFB24[0m
+[0;32mI (937) i2c_bus: i2c_bus_init OK (port=0 sda=2 scl=1)[0m
+[1;31mE (942) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (947) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (954) i2c.master: i2c_master_multi_buffer_transmit(1214): I2C transaction failed[0m
+[0;33mW (961) rtc_pcf8563: PCF8563 khong phan hoi (co gan chip khong / dung dia chi 0x51 khong?)[0m
+[0;33mW (970) ntp_time: Dong ho he thong chua hop le (vua boot/reset)[0m
+[0;33mW (975) ntp_time: Khong co RTC ngoai -- gio se sai cho toi khi SNTP dong bo duoc[0m
+[0;32mI (982) i2c_bus: i2c_bus_init OK (port=1 sda=8 scl=18)[0m
+[0;32mI (987) fram: FRAM MB85RC256V OK (0x50, 32 KB)[0m
+[0;32mI (1034) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (1104) sd_card: da mount the /sdcard: SDABC, 14995 MB, trong 14995 MB[0m
+[0;32mI (1104) sd_log: ghi log vao the: /sdcard/LOG, giu 180 ngay[0m
+[0;32mI (1107) data_queue: FRAM: 0 ban ghi, 0/32512 byte[0m
+[0;32mI (1114) data_queue: san sang: FRAM 0 ban ghi, SD rong[0m
+[0;32mI (1114) main: ===== Gateway Noi Bai FW 1.0.0 HW Gateway_V2, id ACA7041DFB24, phan vung ota_0, reset reason 1 =====[0m
+[0;32mI (1124) net_gsm: init: uart=1 tx=47 rx=48 reset=45 apn=v-internet[0m
+[0;32mI (1130) net_gsm: reset A7680C[0m
+[0;32mI (1133) pp: pp rom version: e7ae62f[0m
+[0;32mI (1136) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1142) wifi:wifi driver task: 3fcc3f48, prio:23, stack:6656, core=0[0m
+[0;32mI (1147) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1151) wifi:wifi certification version: v7.0[0m
+[0;32mI (1155) wifi:config NVS flash: disabled[0m
+[0;32mI (1159) wifi:config nano formatting: disabled[0m
+[0;32mI (1163) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1168) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1172) wifi:Init management short buffer num: 32[0m
+[0;32mI (1177) wifi:Init static tx buffer num: 16[0m
+[0;32mI (1181) wifi:Init tx cache buffer num: 32[0m
+[0;32mI (1184) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1188) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1193) wifi:Init static rx buffer num: 16[0m
+[0;32mI (1196) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1201) wifi_init: rx ba win: 16[0m
+[0;32mI (1203) wifi_init: accept mbox: 6[0m
+[0;32mI (1207) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1210) wifi_init: udp mbox: 6[0m
+[0;32mI (1212) wifi_init: tcp mbox: 6[0m
+[0;32mI (1215) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1219) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1222) wifi_init: tcp mss: 1440[0m
+[0;32mI (1225) wifi_init: WiFi/LWIP prefer SPIRAM[0m
+[0;32mI (1229) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1233) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1298) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1327) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (1334) wifi:mode : softAP (ac:a7:04:1d:fb:25)[0m
+[0;32mI (1336) wifi:Total power save buffer number: 8[0m
+[0;32mI (1336) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1339) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1343) wifi:I (1343) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+Set ps type: 0, coexist: 0
+
+[0;32mI (1355) update_fw: AP nap firmware: SSID "GW-NOIBAI-FB24", trang http://192.168.4.1/[0m
+[0;32mI (1364) main_task: Returned from app_main()[0m
+[0;32mI (11633) uart_resource: tx_io_num: 47,rx_io_num: 48[0m
+[0;32mI (11633) uart: ESP_INTR_FLAG_IRAM flag not set while CONFIG_UART_ISR_IN_IRAM is enabled, flag updated[0m
+[0;32mI (11636) uart: queue free spaces: 30[0m
+[0;33mW (11640) uart_terminal: Rx Break[0m
+[0;33mW (11642) uart_terminal: Rx Break[0m
+[0;33mW (11645) uart_terminal: Rx Break[0m
+[0;33mW (11648) uart_terminal: Rx Break[0m
+[0;33mW (11652) uart_terminal: Rx Break[0m
+[0;33mW (11654) uart_terminal: Rx Break[0m
+[0;33mW (11657) uart_terminal: Rx Break[0m
+[0;33mW (11660) uart_terminal: Rx Break[0m
+[0;33mW (11686) uart_terminal: Rx Break[0m
+[0;33mW (11686) uart_terminal: Rx Break[0m
+[0;33mW (11686) uart_terminal: Rx Break[0m
+[0;33mW (11688) uart_terminal: Rx Break[0m
+[0;33mW (11788) uart_terminal: Rx Break[0m
+[0;33mW (11788) uart_terminal: Rx Break[0m
+[0;33mW (11788) uart_terminal: Rx Break[0m
+[0;33mW (11790) uart_terminal: Rx Break[0m
+[0;33mW (11891) uart_terminal: Rx Break[0m
+[0;33mW (11891) uart_terminal: Rx Break[0m
+[0;33mW (11893) uart_terminal: Rx Break[0m
+[0;33mW (11893) uart_terminal: Rx Break[0m
+[0;33mW (11893) uart_terminal: Rx Break[0m
+[0;33mW (11937) uart_terminal: Rx Break[0m
+[0;33mW (11993) uart_terminal: Rx Break[0m
+[0;33mW (11993) uart_terminal: Rx Break[0m
+[0;33mW (11993) uart_terminal: Rx Break[0m
+[0;33mW (11993) uart_terminal: Rx Break[0m
+[0;33mW (11995) uart_terminal: Rx Break[0m
+[0;33mW (11997) uart_terminal: Rx Break[0m
+[0;33mW (12096) uart_terminal: Rx Break[0m
+[0;33mW (12199) uart_terminal: Rx Break[0m
+[0;33mW (12200) uart_terminal: Rx Break[0m
+[0;33mW (12200) uart_terminal: Rx Break[0m
+[0;33mW (12220) uart_terminal: Rx Break[0m
+[0;33mW (12220) uart_terminal: Rx Break[0m
+[0;33mW (12220) uart_terminal: Rx Break[0m
+[0;33mW (12301) uart_terminal: Rx Break[0m
+[0;33mW (12334) uart_terminal: Rx Break[0m
+[0;33mW (12334) uart_terminal: Rx Break[0m
+[0;33mW (12355) uart_terminal: Rx Break[0m
+[0;33mW (12355) uart_terminal: Rx Break[0m
+[0;33mW (12402) uart_terminal: Rx Break[0m
+[0;33mW (12403) uart_terminal: Rx Break[0m
+[0;33mW (12403) uart_terminal: Rx Break[0m
+[0;33mW (12404) uart_terminal: Rx Break[0m
+[0;33mW (12404) uart_terminal: Rx Break[0m
+[0;33mW (12460) uart_terminal: Rx Break[0m
+[0;33mW (12460) uart_terminal: Rx Break[0m
+[0;33mW (12505) uart_terminal: Rx Break[0m
+[0;33mW (12505) uart_terminal: Rx Break[0m
+[0;33mW (12505) uart_terminal: Rx Break[0m
+[0;33mW (12507) uart_terminal: Rx Break[0m
+[0;33mW (12607) uart_terminal: Rx Break[0m
+[0;33mW (12607) uart_terminal: Rx Break[0m
+[0;33mW (12607) uart_terminal: Rx Break[0m
+[0;33mW (12609) uart_terminal: Rx Break[0m
+[0;33mW (12640) uart_terminal: Rx Break[0m
+[0;33mW (12710) uart_terminal: Rx Break[0m
+[0;33mW (12710) uart_terminal: Rx Break[0m
+[0;33mW (12710) uart_terminal: Rx Break[0m
+[0;33mW (12712) uart_terminal: Rx Break[0m
+[0;33mW (12812) uart_terminal: Rx Break[0m
+[0;33mW (12812) uart_terminal: Rx Break[0m
+[0;33mW (12812) uart_terminal: Rx Break[0m
+[0;33mW (12814) uart_terminal: Rx Break[0m
+[0;33mW (12814) uart_terminal: Rx Break[0m
+[0;33mW (12915) uart_terminal: Rx Break[0m
+[0;33mW (12915) uart_terminal: Rx Break[0m
+[0;33mW (12915) uart_terminal: Rx Break[0m
+[0;33mW (12915) uart_terminal: Rx Break[0m
+[0;33mW (12917) uart_terminal: Rx Break[0m
+[0;33mW (12919) uart_terminal: Rx Break[0m
+[0;33mW (12922) uart_terminal: Rx Break[0m
+[0;33mW (12925) uart_terminal: Rx Break[0m
+[0;33mW (12937) uart_terminal: Rx Break[0m
+[0;33mW (12937) uart_terminal: Rx Break[0m
+[0;33mW (12937) uart_terminal: Rx Break[0m
+[0;33mW (12937) uart_terminal: Rx Break[0m
+[0;33mW (13040) uart_terminal: Rx Break[0m
+[0;33mW (13040) uart_terminal: Rx Break[0m
+[0;33mW (13040) uart_terminal: Rx Break[0m
+[0;33mW (13040) uart_terminal: Rx Break[0m
+[0;33mW (13041) uart_terminal: Rx Break[0m
+[0;33mW (13101) uart_terminal: Rx Break[0m
+[0;33mW (13104) uart_terminal: Rx Break[0m
+[0;33mW (13120) uart_terminal: Rx Break[0m
+[0;33mW (13222) uart_terminal: Rx Break[0m
+[0;33mW (13223) uart_terminal: Rx Break[0m
+[0;33mW (13223) uart_terminal: Rx Break[0m
+[0;33mW (13224) uart_terminal: Rx Break[0m
+[0;33mW (13224) uart_terminal: Rx Break[0m
+[0;33mW (13324) uart_terminal: Rx Break[0m
+[0;33mW (13324) uart_terminal: Rx Break[0m
+[0;33mW (13326) uart_terminal: Rx Break[0m
+[0;33mW (13334) uart_terminal: Rx Break[0m
+[0;33mW (13355) uart_terminal: Rx Break[0m
+[0;33mW (13427) uart_terminal: Rx Break[0m
+[0;33mW (13427) uart_terminal: Rx Break[0m
+[0;33mW (13427) uart_terminal: Rx Break[0m
+[0;33mW (13428) uart_terminal: Rx Break[0m
+[0;33mW (13428) uart_terminal: Rx Break[0m
+[0;33mW (13431) uart_terminal: Rx Break[0m
+[0;33mW (13434) uart_terminal: Rx Break[0m
+[0;33mW (13437) uart_terminal: Rx Break[0m
+[0;33mW (13440) uart_terminal: Rx Break[0m
+[0;33mW (13443) uart_terminal: Rx Break[0m
+[0;33mW (13446) uart_terminal: Rx Break[0m
+[0;33mW (13450) uart_terminal: Rx Break[0m
+[0;33mW (13453) uart_terminal: Rx Break[0m
+[0;33mW (13456) uart_terminal: Rx Break[0m
+[0;33mW (13459) uart_terminal: Rx Break[0m
+[0;33mW (13462) uart_terminal: Rx Break[0m
+[0;33mW (13465) uart_terminal: Rx Break[0m
+[0;33mW (13468) uart_terminal: Rx Break[0m
+[0;33mW (13471) uart_terminal: Rx Break[0m
+[0;33mW (13474) uart_terminal: Rx Break[0m
+[0;33mW (13477) uart_terminal: Rx Break[0m
+[0;33mW (13480) uart_terminal: Rx Break[0m
+[0;33mW (13483) uart_terminal: Rx Break[0m
+[0;33mW (13486) uart_terminal: Rx Break[0m
+[0;33mW (13489) uart_terminal: Rx Break[0m
+[0;33mW (13492) uart_terminal: Rx Break[0m
+[0;33mW (13495) uart_terminal: Rx Break[0m
+[0;33mW (13498) uart_terminal: Rx Break[0m
+[0;33mW (13501) uart_terminal: Rx Break[0m
+[0;33mW (13504) uart_terminal: Rx Break[0m
+[0;33mW (13507) uart_terminal: Rx Break[0m
+[0;33mW (13510) uart_terminal: Rx Break[0m
+[0;33mW (13513) uart_terminal: Rx Break[0m
+[0;33mW (13516) uart_terminal: Rx Break[0m
+[0;33mW (13519) uart_terminal: Rx Break[0m
+[0;33mW (13522) uart_terminal: Rx Break[0m
+[0;33mW (13525) uart_terminal: Rx Break[0m
+[0;33mW (13528) uart_terminal: Rx Break[0m
+[0;33mW (13532) uart_terminal: Rx Break[0m
+[0;33mW (13535) uart_terminal: Rx Break[0m
+[0;33mW (13538) uart_terminal: Rx Break[0m
+[0;33mW (13541) uart_terminal: Rx Break[0m
+[0;33mW (13544) uart_terminal: Rx Break[0m
+[0;33mW (13547) uart_terminal: Rx Break[0m
+[0;33mW (13550) uart_terminal: Rx Break[0m
+[0;33mW (13553) uart_terminal: Rx Break[0m
+[0;33mW (13556) uart_terminal: Rx Break[0m
+[0;33mW (13559) uart_terminal: Rx Break[0m
+[0;33mW (13562) uart_terminal: Rx Break[0m
+[0;33mW (13632) uart_terminal: Rx Break[0m
+[0;33mW (13632) uart_terminal: Rx Break[0m
+[0;33mW (13632) uart_terminal: Rx Break[0m
+[0;33mW (13634) uart_terminal: Rx Break[0m
+[0;33mW (13634) uart_terminal: Rx Break[0m
+[0;33mW (13640) uart_terminal: Rx Break[0m
+[0;33mW (13734) uart_terminal: Rx Break[0m
+[0;33mW (13734) uart_terminal: Rx Break[0m
+[0;33mW (13734) uart_terminal: Rx Break[0m
+[0;33mW (13736) uart_terminal: Rx Break[0m
+[0;33mW (13736) uart_terminal: Rx Break[0m
+[0;33mW (13837) uart_terminal: Rx Break[0m
+[0;33mW (13837) uart_terminal: Rx Break[0m
+[0;33mW (13837) uart_terminal: Rx Break[0m
+[0;33mW (13837) uart_terminal: Rx Break[0m
+[0;33mW (13838) uart_terminal: Rx Break[0m
+[0;33mW (13937) uart_terminal: Rx Break[0m
+[0;33mW (13937) uart_terminal: Rx Break[0m
+[0;33mW (13937) uart_terminal: Rx Break[0m
+[0;33mW (13939) uart_terminal: Rx Break[0m
+[0;33mW (14042) uart_terminal: Rx Break[0m
+[0;33mW (14104) uart_terminal: Rx Break[0m
+[0;33mW (14104) uart_terminal: Rx Break[0m
+[0;33mW (14104) uart_terminal: Rx Break[0m
+[0;33mW (14145) uart_terminal: Rx Break[0m
+[0;33mW (14246) uart_terminal: Rx Break[0m
+[0;33mW (14246) uart_terminal: Rx Break[0m
+[0;33mW (14246) uart_terminal: Rx Break[0m
+[0;33mW (14321) uart_terminal: Rx Break[0m
+[0;33mW (14321) uart_terminal: Rx Break[0m
+[0;33mW (14321) uart_terminal: Rx Break[0m
+[0;33mW (14334) uart_terminal: Rx Break[0m
+[0;33mW (14348) uart_terminal: Rx Break[0m
+[0;33mW (14348) uart_terminal: Rx Break[0m
+[0;33mW (14348) uart_terminal: Rx Break[0m
+[0;33mW (14350) uart_terminal: Rx Break[0m
+[0;33mW (14355) uart_terminal: Rx Break[0m
+[0;33mW (14421) uart_terminal: Rx Break[0m
+[0;33mW (14421) uart_terminal: Rx Break[0m
+[0;33mW (14451) uart_terminal: Rx Break[0m
+[0;33mW (14451) uart_terminal: Rx Break[0m
+[0;33mW (14451) uart_terminal: Rx Break[0m
+[0;33mW (14453) uart_terminal: Rx Break[0m
+[0;33mW (14553) uart_terminal: Rx Break[0m
+[0;33mW (14553) uart_terminal: Rx Break[0m
+[0;33mW (14555) uart_terminal: Rx Break[0m
+[0;33mW (14640) uart_terminal: Rx Break[0m
+[0;33mW (14656) uart_terminal: Rx Break[0m
+[0;33mW (14656) uart_terminal: Rx Break[0m
+[0;33mW (14656) uart_terminal: Rx Break[0m
+[0;33mW (14658) uart_terminal: Rx Break[0m
+[0;33mW (14658) uart_terminal: Rx Break[0m
+[0;33mW (14758) uart_terminal: Rx Break[0m
+[0;33mW (14758) uart_terminal: Rx Break[0m
+[0;33mW (14758) uart_terminal: Rx Break[0m
+[0;33mW (14861) uart_terminal: Rx Break[0m
+[0;33mW (14861) uart_terminal: Rx Break[0m
+[0;33mW (14861) uart_terminal: Rx Break[0m
+[0;33mW (14862) uart_terminal: Rx Break[0m
+[0;33mW (14862) uart_terminal: Rx Break[0m
+[0;33mW (14865) uart_terminal: Rx Break[0m
+[0;33mW (14868) uart_terminal: Rx Break[0m
+[0;33mW (14871) uart_terminal: Rx Break[0m
+[0;33mW (14874) uart_terminal: Rx Break[0m
+[0;33mW (14877) uart_terminal: Rx Break[0m
+[0;33mW (14880) uart_terminal: Rx Break[0m
+[0;33mW (14883) uart_terminal: Rx Break[0m
+[0;33mW (14886) uart_terminal: Rx Break[0m
+[0;33mW (14889) uart_terminal: Rx Break[0m
+[0;33mW (14892) uart_terminal: Rx Break[0m
+[0;33mW (14895) uart_terminal: Rx Break[0m
+[0;33mW (14898) uart_terminal: Rx Break[0m
+[0;33mW (14901) uart_terminal: Rx Break[0m
+[0;33mW (14904) uart_terminal: Rx Break[0m
+[0;33mW (14907) uart_terminal: Rx Break[0m
+[0;33mW (14910) uart_terminal: Rx Break[0m
+[0;33mW (14913) uart_terminal: Rx Break[0m
+[0;33mW (14916) uart_terminal: Rx Break[0m
+[0;33mW (14919) uart_terminal: Rx Break[0m
+[0;33mW (14923) uart_terminal: Rx Break[0m
+[0;33mW (14926) uart_terminal: Rx Break[0m
+[0;33mW (14929) uart_terminal: Rx Break[0m
+[0;33mW (14932) uart_terminal: Rx Break[0m
+[0;33mW (14935) uart_terminal: Rx Break[0m
+[0;33mW (14938) uart_terminal: Rx Break[0m
+[0;33mW (14941) uart_terminal: Rx Break[0m
+[0;33mW (14944) uart_terminal: Rx Break[0m
+[0;33mW (14947) uart_terminal: Rx Break[0m
+[0;33mW (14950) uart_terminal: Rx Break[0m
+[0;33mW (14953) uart_terminal: Rx Break[0m
+[0;33mW (14956) uart_terminal: Rx Break[0m
+[0;33mW (14959) uart_terminal: Rx Break[0m
+[0;33mW (14962) uart_terminal: Rx Break[0m
+[0;33mW (14965) uart_terminal: Rx Break[0m
+[0;33mW (14968) uart_terminal: Rx Break[0m
+[0;33mW (14971) uart_terminal: Rx Break[0m
+[0;33mW (14974) uart_terminal: Rx Break[0m
+[0;33mW (14977) uart_terminal: Rx Break[0m
+[0;33mW (14980) uart_terminal: Rx Break[0m
+[0;33mW (14983) uart_terminal: Rx Break[0m
+[0;33mW (14986) uart_terminal: Rx Break[0m
+[0;33mW (14989) uart_terminal: Rx Break[0m
+[0;33mW (14992) uart_terminal: Rx Break[0m
+[0;33mW (14995) uart_terminal: Rx Break[0m
+[0;33mW (15065) uart_terminal: Rx Break[0m
+[0;33mW (15066) uart_terminal: Rx Break[0m
+[0;33mW (15066) uart_terminal: Rx Break[0m
+[0;33mW (15066) uart_terminal: Rx Break[0m
+[0;33mW (15067) uart_terminal: Rx Break[0m
+[0;33mW (15070) uart_terminal: Rx Break[0m
+[0;33mW (15073) uart_terminal: Rx Break[0m
+[0;33mW (15104) uart_terminal: Rx Break[0m
+[0;33mW (15104) uart_terminal: Rx Break[0m
+[0;33mW (15104) uart_terminal: Rx Break[0m
+[0;33mW (15140) uart_terminal: Rx Break[0m
+[0;33mW (15140) uart_terminal: Rx Break[0m
+[0;33mW (15140) uart_terminal: Rx Break[0m
+[0;33mW (15167) uart_terminal: Rx Break[0m
+[0;33mW (15167) uart_terminal: Rx Break[0m
+[0;33mW (15167) uart_terminal: Rx Break[0m
+[0;33mW (15168) uart_terminal: Rx Break[0m
+[0;33mW (15169) uart_terminal: Rx Break[0m
+[0;33mW (15171) uart_terminal: Rx Break[0m
+[0;33mW (15263) uart_terminal: Rx Break[0m
+[0;33mW (15270) uart_terminal: Rx Break[0m
+[0;33mW (15270) uart_terminal: Rx Break[0m
+[0;33mW (15270) uart_terminal: Rx Break[0m
+[0;33mW (15272) uart_terminal: Rx Break[0m
+[0;33mW (15334) uart_terminal: Rx Break[0m
+[0;33mW (15355) uart_terminal: Rx Break[0m
+[0;33mW (15372) uart_terminal: Rx Break[0m
+[0;33mW (15372) uart_terminal: Rx Break[0m
+[0;33mW (15372) uart_terminal: Rx Break[0m
+[0;33mW (15374) uart_terminal: Rx Break[0m
+[0;33mW (15374) uart_terminal: Rx Break[0m
+[0;33mW (15475) uart_terminal: Rx Break[0m
+[0;33mW (15475) uart_terminal: Rx Break[0m
+[0;33mW (15475) uart_terminal: Rx Break[0m
+[0;33mW (15477) uart_terminal: Rx Break[0m
+[0;33mW (15565) uart_terminal: Rx Break[0m
+[0;33mW (15566) uart_terminal: Rx Break[0m
+[0;33mW (15577) uart_terminal: Rx Break[0m
+[0;33mW (15577) uart_terminal: Rx Break[0m
+[0;33mW (15577) uart_terminal: Rx Break[0m
+[0;33mW (15579) uart_terminal: Rx Break[0m
+[0;33mW (15579) uart_terminal: Rx Break[0m
+[0;33mW (15581) uart_terminal: Rx Break[0m
+[0;33mW (15584) uart_terminal: Rx Break[0m
+[0;33mW (15640) uart_terminal: Rx Break[0m
+[0;33mW (15640) uart_terminal: Rx Break[0m
+[0;33mW (15640) uart_terminal: Rx Break[0m
+[0;33mW (15640) uart_terminal: Rx Break[0m
+[0;33mW (15680) uart_terminal: Rx Break[0m
+[0;33mW (15680) uart_terminal: Rx Break[0m
+[0;33mW (15680) uart_terminal: Rx Break[0m
+[0;33mW (15782) uart_terminal: Rx Break[0m
+[0;33mW (15885) uart_terminal: Rx Break[0m
+[0;33mW (15937) uart_terminal: Rx Break[0m
+[0;33mW (15937) uart_terminal: Rx Break[0m
+[0;33mW (15937) uart_terminal: Rx Break[0m
+[0;33mW (15937) uart_terminal: Rx Break[0m
+[0;33mW (15938) uart_terminal: Rx Break[0m
+[0;33mW (15941) uart_terminal: Rx Break[0m
+[0;33mW (15944) uart_terminal: Rx Break[0m
+[0;33mW (15947) uart_terminal: Rx Break[0m
+[0;33mW (15950) uart_terminal: Rx Break[0m
+[0;33mW (15953) uart_terminal: Rx Break[0m
+[0;33mW (15956) uart_terminal: Rx Break[0m
+[0;33mW (15959) uart_terminal: Rx Break[0m
+[0;33mW (15962) uart_terminal: Rx Break[0m
+[0;33mW (15965) uart_terminal: Rx Break[0m
+[0;33mW (15968) uart_terminal: Rx Break[0m
+[0;33mW (15971) uart_terminal: Rx Break[0m
+[0;33mW (15974) uart_terminal: Rx Break[0m
+[0;33mW (15977) uart_terminal: Rx Break[0m
+[0;33mW (15980) uart_terminal: Rx Break[0m
+[0;33mW (15983) uart_terminal: Rx Break[0m
+[0;33mW (15986) uart_terminal: Rx Break[0m
+[0;33mW (15989) uart_terminal: Rx Break[0m
+[0;33mW (15992) uart_terminal: Rx Break[0m
+[0;33mW (15995) uart_terminal: Rx Break[0m
+[0;33mW (15998) uart_terminal: Rx Break[0m
+[0;33mW (16001) uart_terminal: Rx Break[0m
+[0;33mW (16005) uart_terminal: Rx Break[0m
+[0;33mW (16008) uart_terminal: Rx Break[0m
+[0;33mW (16011) uart_terminal: Rx Break[0m
+[0;33mW (16014) uart_terminal: Rx Break[0m
+[0;33mW (16017) uart_terminal: Rx Break[0m
+[0;33mW (16020) uart_terminal: Rx Break[0m
+[0;33mW (16023) uart_terminal: Rx Break[0m
+[0;33mW (16026) uart_terminal: Rx Break[0m
+[0;33mW (16029) uart_terminal: Rx Break[0m
+[0;33mW (16032) uart_terminal: Rx Break[0m
+[0;33mW (16035) uart_terminal: Rx Break[0m
+[0;33mW (16038) uart_terminal: Rx Break[0m
+[0;33mW (16041) uart_terminal: Rx Break[0m
+[0;33mW (16044) uart_terminal: Rx Break[0m
+[0;33mW (16047) uart_terminal: Rx Break[0m
+[0;33mW (16050) uart_terminal: Rx Break[0m
+[0;33mW (16053) uart_terminal: Rx Break[0m
+[0;33mW (16056) uart_terminal: Rx Break[0m
+[0;33mW (16059) uart_terminal: Rx Break[0m
+[0;33mW (16062) uart_terminal: Rx Break[0m
+[0;33mW (16065) uart_terminal: Rx Break[0m
+[0;33mW (16068) uart_terminal: Rx Break[0m
+[0;33mW (16071) uart_terminal: Rx Break[0m
+[0;33mW (16074) uart_terminal: Rx Break[0m
+[0;33mW (16077) uart_terminal: Rx Break[0m
+[0;33mW (16080) uart_terminal: Rx Break[0m
+[0;33mW (16084) uart_terminal: Rx Break[0m
+[0;33mW (16087) uart_terminal: Rx Break[0m
+[0;33mW (16090) uart_terminal: Rx Break[0m
+[0;33mW (16093) uart_terminal: Rx Break[0m
+[0;33mW (16096) uart_terminal: Rx Break[0m
+[0;33mW (16099) uart_terminal: Rx Break[0m
+[0;33mW (16102) uart_terminal: Rx Break[0m
+[0;33mW (16105) uart_terminal: Rx Break[0m
+[0;33mW (16108) uart_terminal: Rx Break[0m
+[0;33mW (16111) uart_terminal: Rx Break[0m
+[0;33mW (16114) uart_terminal: Rx Break[0m
+[0;33mW (16117) uart_terminal: Rx Break[0m
+[0;33mW (16120) uart_terminal: Rx Break[0m
+[0;33mW (16123) uart_terminal: Rx Break[0m
+[0;33mW (16126) uart_terminal: Rx Break[0m
+[0;33mW (16140) uart_terminal: Rx Break[0m
+[0;33mW (16191) uart_terminal: Rx Break[0m
+[0;33mW (16192) uart_terminal: Rx Break[0m
+[0;33mW (16192) uart_terminal: Rx Break[0m
+[0;33mW (16294) uart_terminal: Rx Break[0m
+[0;33mW (16295) uart_terminal: Rx Break[0m
+[0;33mW (16295) uart_terminal: Rx Break[0m
+[0;33mW (16334) uart_terminal: Rx Break[0m
+[0;33mW (16355) uart_terminal: Rx Break[0m
+[0;33mW (16396) uart_terminal: Rx Break[0m
+[0;33mW (16396) uart_terminal: Rx Break[0m
+[0;33mW (16396) uart_terminal: Rx Break[0m
+[0;33mW (16398) uart_terminal: Rx Break[0m
+[0;33mW (16499) uart_terminal: Rx Break[0m
+[0;33mW (16499) uart_terminal: Rx Break[0m
+[0;33mW (16499) uart_terminal: Rx Break[0m
+[0;33mW (16501) uart_terminal: Rx Break[0m
+[0;33mW (16501) uart_terminal: Rx Break[0m
+[0;33mW (16503) uart_terminal: Rx Break[0m
+[0;33mW (16601) uart_terminal: Rx Break[0m
+[0;33mW (16603) uart_terminal: Rx Break[0m
+[0;33mW (16603) uart_terminal: Rx Break[0m
+[0;33mW (16640) uart_terminal: Rx Break[0m
+[0;33mW (16640) uart_terminal: Rx Break[0m
+[0;33mW (16640) uart_terminal: Rx Break[0m
+[0;33mW (16640) uart_terminal: Rx Break[0m
+[0;33mW (16704) uart_terminal: Rx Break[0m
+[0;33mW (16806) uart_terminal: Rx Break[0m
+[0;33mW (16808) uart_terminal: Rx Break[0m
+[0;33mW (16909) uart_terminal: Rx Break[0m
+[0;33mW (16909) uart_terminal: Rx Break[0m
+[0;33mW (16910) uart_terminal: Rx Break[0m
+[0;33mW (16911) uart_terminal: Rx Break[0m
+[0;33mW (17010) uart_terminal: Rx Break[0m
+[0;33mW (17011) uart_terminal: Rx Break[0m
+[0;33mW (17011) uart_terminal: Rx Break[0m
+[0;33mW (17011) uart_terminal: Rx Break[0m
+[0;33mW (17012) uart_terminal: Rx Break[0m
+[0;33mW (17015) uart_terminal: Rx Break[0m
+[0;33mW (17018) uart_terminal: Rx Break[0m
+[0;33mW (17021) uart_terminal: Rx Break[0m
+[0;33mW (17024) uart_terminal: Rx Break[0m
+[0;33mW (17027) uart_terminal: Rx Break[0m
+[0;33mW (17030) uart_terminal: Rx Break[0m
+[0;33mW (17033) uart_terminal: Rx Break[0m
+[0;33mW (17036) uart_terminal: Rx Break[0m
+[0;33mW (17039) uart_terminal: Rx Break[0m
+[0;33mW (17042) uart_terminal: Rx Break[0m
+[0;33mW (17045) uart_terminal: Rx Break[0m
+[0;33mW (17048) uart_terminal: Rx Break[0m
+[0;33mW (17051) uart_terminal: Rx Break[0m
+[0;33mW (17054) uart_terminal: Rx Break[0m
+[0;33mW (17057) uart_terminal: Rx Break[0m
+[0;33mW (17060) uart_terminal: Rx Break[0m
+[0;33mW (17063) uart_terminal: Rx Break[0m
+[0;33mW (17066) uart_terminal: Rx Break[0m
+[0;33mW (17069) uart_terminal: Rx Break[0m
+[0;33mW (17072) uart_terminal: Rx Break[0m
+[0;33mW (17075) uart_terminal: Rx Break[0m
+[0;33mW (17078) uart_terminal: Rx Break[0m
+[0;33mW (17081) uart_terminal: Rx Break[0m
+[0;33mW (17084) uart_terminal: Rx Break[0m
+[0;33mW (17088) uart_terminal: Rx Break[0m
+[0;33mW (17091) uart_terminal: Rx Break[0m
+[0;33mW (17094) uart_terminal: Rx Break[0m
+[0;33mW (17097) uart_terminal: Rx Break[0m
+[0;33mW (17100) uart_terminal: Rx Break[0m
+[0;33mW (17103) uart_terminal: Rx Break[0m
+[0;33mW (17106) uart_terminal: Rx Break[0m
+[0;33mW (17109) uart_terminal: Rx Break[0m
+[0;33mW (17113) uart_terminal: Rx Break[0m
+[0;33mW (17115) uart_terminal: Rx Break[0m
+[0;33mW (17118) uart_terminal: Rx Break[0m
+[0;33mW (17121) uart_terminal: Rx Break[0m
+[0;33mW (17124) uart_terminal: Rx Break[0m
+[0;33mW (17127) uart_terminal: Rx Break[0m
+[0;33mW (17130) uart_terminal: Rx Break[0m
+[0;33mW (17140) uart_terminal: Rx Break[0m
+[0;33mW (17215) uart_terminal: Rx Break[0m
+[0;33mW (17215) uart_terminal: Rx Break[0m
+[0;33mW (17216) uart_terminal: Rx Break[0m
+[0;33mW (17217) uart_terminal: Rx Break[0m
+[0;33mW (17318) uart_terminal: Rx Break[0m
+[0;33mW (17318) uart_terminal: Rx Break[0m
+[0;33mW (17318) uart_terminal: Rx Break[0m
+[0;33mW (17320) uart_terminal: Rx Break[0m
+[0;33mW (17320) uart_terminal: Rx Break[0m
+[0;33mW (17334) uart_terminal: Rx Break[0m
+[0;33mW (17355) uart_terminal: Rx Break[0m
+[0;33mW (17420) uart_terminal: Rx Break[0m
+[0;33mW (17420) uart_terminal: Rx Break[0m
+[0;33mW (17420) uart_terminal: Rx Break[0m
+[0;33mW (17640) uart_terminal: Rx Break[0m
+[0;33mW (17640) uart_terminal: Rx Break[0m
+[0;33mW (17640) uart_terminal: Rx Break[0m
+[0;33mW (17640) uart_terminal: Rx Break[0m
+[0;33mW (17728) uart_terminal: Rx Break[0m
+[0;33mW (17828) uart_terminal: Rx Break[0m
+[0;33mW (17828) uart_terminal: Rx Break[0m
+[0;33mW (17828) uart_terminal: Rx Break[0m
+[0;33mW (17828) uart_terminal: Rx Break[0m
+[0;33mW (17830) uart_terminal: Rx Break[0m
+[0;33mW (17832) uart_terminal: Rx Break[0m
+[0;33mW (17835) uart_terminal: Rx Break[0m
+[0;33mW (17838) uart_terminal: Rx Break[0m
+[0;33mW (17841) uart_terminal: Rx Break[0m
+[0;33mW (17932) uart_terminal: Rx Break[0m
+[0;33mW (17933) uart_terminal: Rx Break[0m
+[0;33mW (17934) uart_terminal: Rx Break[0m
+[0;33mW (17937) uart_terminal: Rx Break[0m
+[0;33mW (17937) uart_terminal: Rx Break[0m
+[0;33mW (18034) uart_terminal: Rx Break[0m
+[0;33mW (18034) uart_terminal: Rx Break[0m
+[0;33mW (18035) uart_terminal: Rx Break[0m
+[0;33mW (18036) uart_terminal: Rx Break[0m
+[0;33mW (18104) uart_terminal: Rx Break[0m
+[0;33mW (18104) uart_terminal: Rx Break[0m
+[0;33mW (18137) uart_terminal: Rx Break[0m
+[0;33mW (18137) uart_terminal: Rx Break[0m
+[0;33mW (18137) uart_terminal: Rx Break[0m
+[0;33mW (18139) uart_terminal: Rx Break[0m
+[0;33mW (18140) uart_terminal: Rx Break[0m
+[0;33mW (18239) uart_terminal: Rx Break[0m
+[0;33mW (18239) uart_terminal: Rx Break[0m
+[0;33mW (18241) uart_terminal: Rx Break[0m
+[0;33mW (18241) uart_terminal: Rx Break[0m
+[0;33mW (18334) uart_terminal: Rx Break[0m
+[0;33mW (18342) uart_terminal: Rx Break[0m
+[0;33mW (18342) uart_terminal: Rx Break[0m
+[0;33mW (18342) uart_terminal: Rx Break[0m
+[0;33mW (18344) uart_terminal: Rx Break[0m
+[0;33mW (18344) uart_terminal: Rx Break[0m
+[0;33mW (18346) uart_terminal: Rx Break[0m
+[0;33mW (18355) uart_terminal: Rx Break[0m
+[0;33mW (18444) uart_terminal: Rx Break[0m
+[0;33mW (18547) uart_terminal: Rx Break[0m
+[0;33mW (18640) uart_terminal: Rx Break[0m
+[0;33mW (18640) uart_terminal: Rx Break[0m
+[0;33mW (18640) uart_terminal: Rx Break[0m
+[0;33mW (18640) uart_terminal: Rx Break[0m
+[0;33mW (18641) uart_terminal: Rx Break[0m
+[0;33mW (18644) uart_terminal: Rx Break[0m
+[0;33mW (18647) uart_terminal: Rx Break[0m
+[0;33mW (18650) uart_terminal: Rx Break[0m
+[0;33mW (18653) uart_terminal: Rx Break[0m
+[0;33mW (18656) uart_terminal: Rx Break[0m
+[0;33mW (18659) uart_terminal: Rx Break[0m
+[0;33mW (18662) uart_terminal: Rx Break[0m
+[0;33mW (18665) uart_terminal: Rx Break[0m
+[0;33mW (18668) uart_terminal: Rx Break[0m
+[0;33mW (18671) uart_terminal: Rx Break[0m
+[0;33mW (18674) uart_terminal: Rx Break[0m
+[0;33mW (18677) uart_terminal: Rx Break[0m
+[0;33mW (18680) uart_terminal: Rx Break[0m
+[0;33mW (18683) uart_terminal: Rx Break[0m
+[0;33mW (18686) uart_terminal: Rx Break[0m
+[0;33mW (18689) uart_terminal: Rx Break[0m
+[0;33mW (18692) uart_terminal: Rx Break[0m
+[0;33mW (18695) uart_terminal: Rx Break[0m
+[0;33mW (18698) uart_terminal: Rx Break[0m
+[0;33mW (18701) uart_terminal: Rx Break[0m
+[0;33mW (18705) uart_terminal: Rx Break[0m
+[0;33mW (18708) uart_terminal: Rx Break[0m
+[0;33mW (18711) uart_terminal: Rx Break[0m
+[0;33mW (18714) uart_terminal: Rx Break[0m
+[0;33mW (18717) uart_terminal: Rx Break[0m
+[0;33mW (18720) uart_terminal: Rx Break[0m
+[0;33mW (18723) uart_terminal: Rx Break[0m
+[0;33mW (18726) uart_terminal: Rx Break[0m
+[0;33mW (18729) uart_terminal: Rx Break[0m
+[0;33mW (18732) uart_terminal: Rx Break[0m
+[0;33mW (18735) uart_terminal: Rx Break[0m
+[0;33mW (18738) uart_terminal: Rx Break[0m
+[0;33mW (18741) uart_terminal: Rx Break[0m
+[0;33mW (18744) uart_terminal: Rx Break[0m
+[0;33mW (18747) uart_terminal: Rx Break[0m
+[0;33mW (18750) uart_terminal: Rx Break[0m
+[0;33mW (18753) uart_terminal: Rx Break[0m
+[0;33mW (18756) uart_terminal: Rx Break[0m
+[0;33mW (18759) uart_terminal: Rx Break[0m
+[0;33mW (18762) uart_terminal: Rx Break[0m
+[0;33mW (18765) uart_terminal: Rx Break[0m
+[0;33mW (18768) uart_terminal: Rx Break[0m
+[0;33mW (18771) uart_terminal: Rx Break[0m
+[0;33mW (18774) uart_terminal: Rx Break[0m
+[0;33mW (18777) uart_terminal: Rx Break[0m
+[0;33mW (18854) uart_terminal: Rx Break[0m
+[0;33mW (18854) uart_terminal: Rx Break[0m
+[0;33mW (18854) uart_terminal: Rx Break[0m
+[0;33mW (18854) uart_terminal: Rx Break[0m
+[0;33mW (18855) uart_terminal: Rx Break[0m
+[0;33mW (18937) uart_terminal: Rx Break[0m
+[0;33mW (18937) uart_terminal: Rx Break[0m
+[0;33mW (18956) uart_terminal: Rx Break[0m
+[0;33mW (18957) uart_terminal: Rx Break[0m
+[0;33mW (18958) uart_terminal: Rx Break[0m
+[0;33mW (19058) uart_terminal: Rx Break[0m
+[0;33mW (19059) uart_terminal: Rx Break[0m
+[0;33mW (19059) uart_terminal: Rx Break[0m
+[0;33mW (19060) uart_terminal: Rx Break[0m
+[0;33mW (19104) uart_terminal: Rx Break[0m
+[0;33mW (19130) uart_terminal: Rx Break[0m
+[0;33mW (19130) uart_terminal: Rx Break[0m
+[0;33mW (19130) uart_terminal: Rx Break[0m
+[0;33mW (19130) uart_terminal: Rx Break[0m
+[0;33mW (19140) uart_terminal: Rx Break[0m
+[0;33mW (19140) uart_terminal: Rx Break[0m
+[0;33mW (19161) uart_terminal: Rx Break[0m
+[0;33mW (19161) uart_terminal: Rx Break[0m
+[0;33mW (19162) uart_terminal: Rx Break[0m
+[0;33mW (19163) uart_terminal: Rx Break[0m
+[0;33mW (19163) uart_terminal: Rx Break[0m
+[0;33mW (19165) uart_terminal: Rx Break[0m
+[0;33mW (19168) uart_terminal: Rx Break[0m
+[0;33mW (19263) uart_terminal: Rx Break[0m
+[0;33mW (19263) uart_terminal: Rx Break[0m
+[0;33mW (19263) uart_terminal: Rx Break[0m
+[0;33mW (19334) uart_terminal: Rx Break[0m
+[0;33mW (19334) uart_terminal: Rx Break[0m
+[0;33mW (19355) uart_terminal: Rx Break[0m

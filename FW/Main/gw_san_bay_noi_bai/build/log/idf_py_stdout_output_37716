@@ -1,0 +1,99 @@
+Command: ninja flash
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai/build/partition_table/partition-table.bin D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai/build/gw_san_bay_noi_bai.bin"
+gw_san_bay_noi_bai.bin binary size 0x145410 bytes. Smallest app partition is 0x400000 bytes. 0x2babf0 bytes (68%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5830 bytes. 0x27d0 bytes (31%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5.1\components\esptool_py && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.5.1 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;C:/Espressif/frameworks/esp-idf-v5.5.1/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai/build -P C:/Espressif/frameworks/esp-idf-v5.5.1/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM19 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x20000 gw_san_bay_noi_bai.bin 0x8000 partition_table/partition-table.bin 0xf000 ota_data_initial.bin
+esptool.py v4.10.0
+Serial port COM19
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: ac:a7:04:1d:fb:24
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00020000 to 0x00165fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x0000f000 to 0x00010fff...
+SHA digest in image updated
+Compressed 22576 bytes to 14354...
+Writing at 0x00000000... (100 %)
+Wrote 22576 bytes (14354 compressed) at 0x00000000 in 0.5 seconds (effective 364.5 kbit/s)...
+Hash of data verified.
+Compressed 1332240 bytes to 866874...
+Writing at 0x00020000... (1 %)
+Writing at 0x0002be75... (3 %)
+Writing at 0x000397d4... (5 %)
+Writing at 0x000459ac... (7 %)
+Writing at 0x0004ae66... (9 %)
+Writing at 0x0004fc2d... (11 %)
+Writing at 0x00055113... (13 %)
+Writing at 0x0005c3a4... (15 %)
+Writing at 0x000669cc... (16 %)
+Writing at 0x0006ec95... (18 %)
+Writing at 0x00074cb0... (20 %)
+Writing at 0x0007a772... (22 %)
+Writing at 0x0007fc05... (24 %)
+Writing at 0x0008610b... (26 %)
+Writing at 0x0008c59d... (28 %)
+Writing at 0x000919e4... (30 %)
+Writing at 0x00096f07... (32 %)
+Writing at 0x0009cc6e... (33 %)
+Writing at 0x000a20b8... (35 %)
+Writing at 0x000a718f... (37 %)
+Writing at 0x000ac4ef... (39 %)
+Writing at 0x000b16f0... (41 %)
+Writing at 0x000b6e8f... (43 %)
+Writing at 0x000bc603... (45 %)
+Writing at 0x000c1c8f... (47 %)
+Writing at 0x000c7770... (49 %)
+Writing at 0x000cd18d... (50 %)
+Writing at 0x000d28be... (52 %)
+Writing at 0x000d7971... (54 %)
+Writing at 0x000dcfdf... (56 %)
+Writing at 0x000e2522... (58 %)
+Writing at 0x000e7a9d... (60 %)
+Writing at 0x000ecb1d... (62 %)
+Writing at 0x000f1d09... (64 %)
+Writing at 0x000f70f6... (66 %)
+Writing at 0x000fca44... (67 %)
+Writing at 0x00101f03... (69 %)
+Writing at 0x001072b4... (71 %)
+Writing at 0x0010c87d... (73 %)
+Writing at 0x001129f3... (75 %)
+Writing at 0x00117a2d... (77 %)
+Writing at 0x0011cb7b... (79 %)
+Writing at 0x00121cc7... (81 %)
+Writing at 0x001276ba... (83 %)
+Writing at 0x0012cb83... (84 %)
+Writing at 0x00132ce4... (86 %)
+Writing at 0x0013bfb7... (88 %)
+Writing at 0x00143aee... (90 %)
+Writing at 0x001491d4... (92 %)
+Writing at 0x0014f007... (94 %)
+Writing at 0x00154d07... (96 %)
+Writing at 0x0015a8a5... (98 %)
+Writing at 0x00160060... (100 %)
+Wrote 1332240 bytes (866874 compressed) at 0x00020000 in 20.1 seconds (effective 529.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 145...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (145 compressed) at 0x00008000 in 0.0 seconds (effective 576.4 kbit/s)...
+Hash of data verified.
+Compressed 8192 bytes to 31...
+Writing at 0x0000f000... (100 %)
+Wrote 8192 bytes (31 compressed) at 0x0000f000 in 0.1 seconds (effective 1220.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

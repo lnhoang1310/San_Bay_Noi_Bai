@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=DIAGRAM.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=DIAGRAM.SchDoc|FileName=MCU.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=DIAGRAM.SchDoc|FileName=MEASURE.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=DIAGRAM.SchDoc|FileName=POWER.SchDoc|SheetNumber=2

@@ -1,0 +1,192 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.1\tools/idf_monitor.py -p COM19 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\gw_san_bay_noi_bai.elf D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Main\gw_san_bay_noi_bai\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.1\tools\idf.py' '-p' 'COM19'
+ESP-ROM:esp32s3-20210327
+Build:Ma�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1700
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x3218
+entry 0x403c894c
+[0;32mI (25) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec 19 2026 01:28:27[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (26) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (32) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (36) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (40) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (44) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (52) boot: Partition Table:[0m
+[0;32mI (55) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (68) boot:  1 otadata          OTA data         01 00 0000f000 00002000[0m
+[0;32mI (74) boot:  2 phy_init         RF data          01 01 00011000 00001000[0m
+[0;32mI (81) boot:  3 ota_0            OTA app          00 10 00020000 00400000[0m
+[0;32mI (87) boot:  4 ota_1            OTA app          00 11 00420000 00400000[0m
+[0;32mI (94) boot:  5 coredump         Unknown data     01 03 00820000 00020000[0m
+[0;32mI (100) boot: End of partition table[0m
+[0;32mI (104) esp_image: segment 0: paddr=00020020 vaddr=3c0d0020 size=2c968h (182632) map[0m
+[0;32mI (138) esp_image: segment 1: paddr=0004c990 vaddr=3fc9f800 size=03688h ( 13960) load[0m
+[0;32mI (141) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=c4424h (803876) map[0m
+[0;32mI (261) esp_image: segment 3: paddr=0011444c vaddr=3fca2e88 size=021d8h (  8664) load[0m
+[0;32mI (263) esp_image: segment 4: paddr=0011662c vaddr=40374000 size=1b740h (112448) load[0m
+[0;32mI (286) esp_image: segment 5: paddr=00131d74 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (298) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (298) boot: Disabling RNG early entropy source...[0m
+[0;32mI (308) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (308) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (308) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (310) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (314) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (319) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (323) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (328) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (333) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (337) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (342) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (347) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (351) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (355) esp_psram: Speed: 80MHz[0m
+[0;32mI (372) mmu_psram: Read only data copied and mapped to SPIRAM[0m
+[0;32mI (437) mmu_psram: Instructions copied and mapped to SPIRAM[0m
+[0;32mI (438) cpu_start: Multicore app[0m
+[0;32mI (799) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (808) cpu_start: Pro cpu start user code[0m
+[0;32mI (808) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (808) app_init: Application information:[0m
+[0;32mI (808) app_init: Project name:     gw_san_bay_noi_bai[0m
+[0;32mI (813) app_init: App version:      1[0m
+[0;32mI (816) app_init: Compile time:     Dec 19 2026 01:27:38[0m
+[0;32mI (821) app_init: ELF file SHA256:  3ba29aa20...[0m
+[0;32mI (825) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (830) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (834) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (838) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (841) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (848) heap_init: At 3FCAA560 len 0003F1B0 (252 KiB): RAM[0m
+[0;32mI (853) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (858) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (863) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (869) esp_psram: Adding pool of 7168K of PSRAM memory to heap allocator[0m
+[0;32mI (875) esp_psram: Adding pool of 13K of PSRAM memory gap generated due to end address alignment of drom to the heap allocator[0m
+[0;32mI (886) spi_flash: detected chip: generic[0m
+[0;32mI (890) spi_flash: flash io: qio[0m
+[0;32mI (893) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (899) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (906) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (910) esp_core_dump_flash: Found partition 'coredump' @ 820000 131072 bytes[0m
+[0;32mI (917) main_task: Started on CPU0[0m
+[0;32mI (920) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (928) main_task: Calling app_main()[0m
+[0;32mI (934) device_id: device_id = ACA7041DFB24[0m
+[0;32mI (935) i2c_bus: i2c_bus_init OK (port=0 sda=2 scl=1)[0m
+[1;31mE (940) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (945) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (952) i2c.master: i2c_master_multi_buffer_transmit(1214): I2C transaction failed[0m
+[0;33mW (959) rtc_pcf8563: PCF8563 khong phan hoi (co gan chip khong / dung dia chi 0x51 khong?)[0m
+[0;33mW (968) ntp_time: Dong ho he thong chua hop le (vua boot/reset)[0m
+[0;33mW (973) ntp_time: Khong co RTC ngoai -- gio se sai cho toi khi SNTP dong bo duoc[0m
+[0;32mI (980) i2c_bus: i2c_bus_init OK (port=1 sda=8 scl=18)[0m
+[0;32mI (985) fram: FRAM MB85RC256V OK (0x50, 32 KB)[0m
+[0;32mI (1189) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (1231) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+[0;32mI (1261) sd_card: da mount the /sdcard: SDABC (SDHC/SDXC), 20000 kHz, 14995 MB, trong 14995 MB[0m
+[0;32mI (1261) main: the SD: MOUNTED[0m
+[0;32mI (1261) indicator: led_sa500: GPIO46 (sang muc 1), nhay 110 +/- 20 ms[0m
+[0;32mI (1267) indicator: led_om: GPIO21 (sang muc 0), nhay 250 +/- 30 ms[0m
+[0;32mI (1273) uart: ESP_INTR_FLAG_IRAM flag not set while CONFIG_UART_ISR_IN_IRAM is enabled, flag updated[0m
+[0;32mI (1283) uart_bus: RS485 UART2: tx=20 rx=19 9600 baud[0m
+[0;32mI (1287) mbm: SA500: hoi 0xA1/0xA2 moi 500 ms, cho 350 ms, CRC NONE[0m
+[0;32mI (1293) main: ===== Gateway Noi Bai FW 1.0.0 HW Gateway_V2, id ACA7041DFB24, phan vung ota_0, reset reason 1 =====[0m
+[0;32mI (1303) net_gsm: init: uart=1 tx=48 rx=47 reset=45 apn=v-internet[0m
+[0;32mI (1309) net_gsm: reset A7680C[0m
+[0;32mI (1312) pp: pp rom version: e7ae62f[0m
+[0;32mI (1315) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1321) wifi:wifi driver task: 3fcbe494, prio:23, stack:6656, core=0[0m
+[0;32mI (1326) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (1330) wifi:wifi certification version: v7.0[0m
+[0;32mI (1334) wifi:config NVS flash: disabled[0m
+[0;32mI (1338) wifi:config nano formatting: disabled[0m
+[0;32mI (1342) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1347) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1351) wifi:Init management short buffer num: 32[0m
+[0;32mI (1356) wifi:Init static tx buffer num: 16[0m
+[0;32mI (1360) wifi:Init tx cache buffer num: 32[0m
+[0;32mI (1363) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1367) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1372) wifi:Init static rx buffer num: 16[0m
+[0;32mI (1375) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1380) wifi_init: rx ba win: 16[0m
+[0;32mI (1382) wifi_init: accept mbox: 6[0m
+[0;32mI (1386) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1389) wifi_init: udp mbox: 6[0m
+[0;32mI (1391) wifi_init: tcp mbox: 6[0m
+[0;32mI (1394) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1398) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1401) wifi_init: tcp mss: 1440[0m
+[0;32mI (1404) wifi_init: WiFi/LWIP prefer SPIRAM[0m
+[0;32mI (1408) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1412) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1477) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (1509) wifi:mode : softAP (ac:a7:04:1d:fb:25)[0m
+[0;32mI (1510) wifi:Total power save buffer number: 8[0m
+[0;32mI (1510) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1511) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1515) wifi:Set ps type: 0, coexist: 0[0m
+[0;32mI (1515) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+
+[0;32mI (1527) update_fw: AP nap firmware: SSID "GW-NOIBAI-FB24", trang http://192.168.4.1/[0m
+[0;32mI (1536) main_task: Returned from app_main()[0m
+[0;33mW (1651) mbm: SA500 Main1 (0xA1): khong tra loi, nhan 0 byte [][0m
+[0;33mW (2035) mbm: SA500 Main2 (0xA2): khong tra loi, nhan 0 byte [][0m
+[0;33mW (2419) mbm: SA500 Main1 (0xA1): khong tra loi, nhan 0 byte [][0m
+[0;33mW (2803) mbm: SA500 Main2 (0xA2): khong tra loi, nhan 0 byte [][0m
+[0;33mW (3187) mbm: SA500 Main1 (0xA1): khong tra loi, nhan 0 byte [][0m
+[0;33mW (3571) mbm: SA500 Main2 (0xA2): khong tra loi, nhan 0 byte [][0m
+[0;32mI (11812) uart_resource: tx_io_num: 48,rx_io_num: 47[0m
+[0;32mI (11812) uart: ESP_INTR_FLAG_IRAM flag not set while CONFIG_UART_ISR_IN_IRAM is enabled, flag updated[0m
+[0;32mI (11815) uart: queue free spaces: 30[0m
+[0;32mI (11879) net_gsm: song OK: rssi=17 (-79 dBm) nha mang=45204 IMEI=868480082622783[0m
+[0;32mI (11948) esp-netif_lwip-ppp: ppp: Connected[0m
+[0;32mI (11957) net_gsm: 4G da ket noi, IP 9.22.201.122[0m
+[0;32mI (11957) esp-netif_lwip-ppp: ppp: Connected[0m
+[0;32mI (11957) net_mgr: ONLINE qua 4G[0m
+[0;32mI (11957) ntp_time: SNTP started[0m
+[0;32mI (21957) ntp_time: SNTP chua dong bo -> thu lai ngay (dinh ky), hoi time.google.com[0m
+[0;32mI (24258) ntp_time: SNTP dong bo thanh cong: 2026-12-21 21:06:35[0m
+[0;32mI (301536) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (301536) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 391, sai khung 0[0m
+[0;32mI (301538) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 390, sai khung 0[0m
+[0;32mI (601545) main: 4G ON rssi=17 | heap 7371604 (min 7368120) | PSRAM 7243312[0m
+[0;32mI (601545) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 782, sai khung 0[0m
+[0;32mI (601547) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 781, sai khung 0[0m
+[0;32mI (901554) main: 4G ON rssi=17 | heap 7371604 (min 7368120) | PSRAM 7243312[0m
+[0;32mI (901554) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 1172, sai khung 0[0m
+[0;32mI (901556) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 1172, sai khung 0[0m
+[0;32mI (924630) ntp_time: SNTP dong bo thanh cong: 2026-12-21 21:21:35[0m
+[0;32mI (1201563) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (1201563) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 1563, sai khung 0[0m
+[0;32mI (1201566) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 1562, sai khung 0[0m
+[0;32mI (1501572) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (1501572) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 1954, sai khung 0[0m
+[0;32mI (1501575) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 1953, sai khung 0[0m
+[0;32mI (1801581) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (1801581) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 2344, sai khung 0[0m
+[0;32mI (1801584) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 2344, sai khung 0[0m
+[0;32mI (1825111) ntp_time: SNTP dong bo thanh cong: 2026-12-21 21:36:36[0m
+[0;32mI (2101590) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (2101590) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 2735, sai khung 0[0m
+[0;32mI (2101593) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 2734, sai khung 0[0m
+[0;32mI (2401599) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (2401599) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 3125, sai khung 0[0m
+[0;32mI (2401602) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 3125, sai khung 0[0m
+[0;32mI (2701608) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (2701608) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 3516, sai khung 0[0m
+[0;32mI (2701611) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 3516, sai khung 0[0m
+[0;32mI (2725434) ntp_time: SNTP dong bo thanh cong: 2026-12-21 21:51:36[0m
+[0;32mI (3001617) main: 4G ON rssi=17 | heap 7371584 (min 7368120) | PSRAM 7243292[0m
+[0;32mI (3001617) main: SA500 Main1 OFFLINE | ok 0, khong tra loi 3907, sai khung 0[0m
+[0;32mI (3001620) main: SA500 Main2 OFFLINE | ok 0, khong tra loi 3906, sai khung 0[0m
