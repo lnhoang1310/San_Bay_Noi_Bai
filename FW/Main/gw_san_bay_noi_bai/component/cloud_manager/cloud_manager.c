@@ -50,6 +50,9 @@ static uint8_t s_conn_fail; /* loi ket noi lien tiep (bao net_manager de reset 4
 static char s_t_cmd[TOPIC_LEN];  /* R/cmd/# */
 static cloud_cmd_cb_t s_cmd_cb;
 static cloud_connected_cb_t s_conn_cb;
+/* Lan cuoi gui duoc goi bat ky len broker (du lieu, status, OTA, nhip tim).
+ * Nhip tim chi gui khi da im lang >= heartbeat_s -> khong ton them khi dang co goi du lieu. */
+static volatile int64_t s_last_tx_us;
 
 /* ================= tien ich ================= */
 
@@ -75,6 +78,7 @@ static bool publish(const char *topic, const char *payload, int qos)
         return false;
     }
     s_st.published++;
+    s_last_tx_us = esp_timer_get_time();
     return true;
 }
 
@@ -226,7 +230,7 @@ static void cloud_task(void *arg)
     const int64_t refresh_us = (int64_t)s_cfg.refresh_s * 1000000;
     const int64_t status_us = (int64_t)s_cfg.status_s * 1000000;
     const int64_t hb_us = (int64_t)s_cfg.heartbeat_s * 1000000;
-    int64_t last_refresh = 0, last_status = 0, last_hb = 0;
+    int64_t last_refresh = 0, last_status = 0;
 
     for (;;)
     {
@@ -244,18 +248,8 @@ static void cloud_task(void *arg)
         {
             publish_status();
             publish_boards(BIT_DIRTY_ALL);
-            last_status = last_refresh = last_hb = now;
+            last_status = last_refresh = now;
             continue;
-        }
-
-        /* Nhip tim: phan mem biet gateway con song (mat nhip vai giay -> bao gateway mat ket noi ngay) */
-        if (hb_us > 0 && now - last_hb >= hb_us)
-        {
-            char p[48];
-            snprintf(p, sizeof(p), "{\"up\":%lu}", (unsigned long)(now / 1000000));
-            if (esp_mqtt_client_publish(s_client, s_t_hb, p, 0, 0, 0) >= 0)
-                s_st.published++;
-            last_hb = now;
         }
 
         if (b & BIT_DIRTY_ALL)
@@ -270,6 +264,19 @@ static void cloud_task(void *arg)
         {
             publish_status();
             last_status = now;
+        }
+
+        /* Nhip tim: chi gui khi da heartbeat_s giay khong co goi nao khac (phan mem tinh moi goi moi la
+         * gateway con song). Dang gui du lieu lien tuc thi khong co nhip tim nao -> do ton 4G. */
+        if (hb_us > 0 && esp_timer_get_time() - s_last_tx_us >= hb_us)
+        {
+            char p[48];
+            snprintf(p, sizeof(p), "{\"up\":%lu}", (unsigned long)(esp_timer_get_time() / 1000000));
+            if (esp_mqtt_client_publish(s_client, s_t_hb, p, 0, 0, 0) >= 0)
+            {
+                s_st.published++;
+                s_last_tx_us = esp_timer_get_time();
+            }
         }
     }
 }
@@ -400,6 +407,7 @@ bool cloud_manager_publish(const char *suffix, const char *payload, int qos, boo
     if (esp_mqtt_client_publish(s_client, topic, payload, 0, qos, retain ? 1 : 0) < 0)
         return false;
     s_st.published++;
+    s_last_tx_us = esp_timer_get_time();
     return true;
 }
 

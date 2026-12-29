@@ -109,9 +109,11 @@
 #define MQTT_KEEPALIVE_S 15
 #define MQTT_REFRESH_S 10 /* gui lai trang thai mach do moi 10 s (ke ca khong doi) */
 #define MQTT_STATUS_S 60  /* gui trang thai gateway moi 60 s */
-/* Nhip tim R/hb moi 1 s: WinForm khong nhan goi moi trong 5 s (GatewayStaleAfter) -> bao gateway mat ket noi.
- * Moi nhip ~100 byte ca TCP/IP: 1 s -> khoang 250-350 MB/thang 4G. 2 s -> mot nua (khi do GatewayStaleAfter >= 6-7 s). */
-#define MQTT_HEARTBEAT_S 1
+/* Nhip tim R/hb: chi gui khi da MQTT_HEARTBEAT_S giay khong co goi nao khac len broker
+ * (dang gui du lieu SA500/OM lien tuc thi khong ton them nhip tim).
+ * WinForm khong nhan goi moi trong 5 s (GatewayStaleAfter) -> bao gateway mat ket noi.
+ * Giu GatewayStaleAfter >= 2,5 x gia tri nay de mat 1 nhip tren 4G khong bao nham. */
+#define MQTT_HEARTBEAT_S 2
 
 /* ================= OTA tu server (lenh + goi tin: xem component/cloud_manager/ota.h) ================= */
 /* Khoa HMAC chung voi server / tool gui lenh (tools/ota_send.py). >= 16 ky tu, DOI truoc khi dung that.

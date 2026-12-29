@@ -15,3 +15,4 @@ D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Winform\san_bay_noi_bai\obj\Release\net10.0-
 D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Winform\san_bay_noi_bai\obj\Release\net10.0-windows7.0\san_bay_noi_bai.genruntimeconfig.cache
 D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Winform\san_bay_noi_bai\obj\Release\net10.0-windows7.0\ref\san_bay_noi_bai.dll
 D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Winform\san_bay_noi_bai\obj\Release\net10.0-windows7.0\san_bay_.F7FE8D2A.Up2Date
+D:\PROJECT\ICORP\SAN_BAY_NOI_BAI\FW\Winform\san_bay_noi_bai\obj\Release\net10.0-windows7.0\san_bay_noi_bai.sourcelink.json

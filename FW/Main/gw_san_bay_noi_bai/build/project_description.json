@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "gw_san_bay_noi_bai",
-    "project_version":    "1.0.2",
+    "project_version":    "1.0.3",
     "project_path":       "D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai",
     "idf_path":           "C:/Espressif/frameworks/esp-idf-v5.5.1",
     "build_dir":          "D:/PROJECT/ICORP/SAN_BAY_NOI_BAI/FW/Main/gw_san_bay_noi_bai/build",
